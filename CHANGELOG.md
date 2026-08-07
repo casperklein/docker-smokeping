@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.14
+
+- [supervisor.sh 0.16](https://github.com/casperklein/supervisor.sh/releases/tag/0.16)
+
 ## 0.13
 
 - `supervisor.sh` and `yq` updated
