@@ -1,6 +1,6 @@
 FROM	debian:13-slim AS build
 
-ARG	SV_VERSION=0.17
+ARG	SV_VERSION=0.19
 ARG	YQ_VERSION=v4.54.3
 ARG	PACKAGES="apache2 smokeping dumb-init iputils-ping curl"
 ARG	DEBIAN_FRONTEND="noninteractive"
@@ -88,7 +88,7 @@ LABEL	org.opencontainers.image.title="docker-smokeping"
 LABEL	org.opencontainers.image.version="$VERSION"
 
 ENTRYPOINT ["/usr/bin/dumb-init", "--"]
-CMD	["/usr/bin/supervisor.sh", "--config", "/etc/supervisor.yaml.sh"]
+CMD	["/usr/bin/supervisor.sh", "--force", "--config", "/etc/supervisor.yaml.sh"]
 
 EXPOSE	80
 

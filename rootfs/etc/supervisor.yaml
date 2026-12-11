@@ -16,5 +16,5 @@ jobs:
   - name: "smokeping"
     command: "/usr/sbin/smokeping --config=/etc/smokeping/config --nodaemon"
     restart: "off"
-    required: "yes"
+    required: "on"
     autostart: "off"
